@@ -1,0 +1,444 @@
+{
+  "title": "Crux of the 108 Upanishads",
+  "subtitle": "Vedānta Distilled Across All 4 Vedas · 22 Indian Languages & 10 World Languages",
+  "languages": [
+    {
+      "code": "sa",
+      "gt": "sa",
+      "group": "indian",
+      "script": "devanagari",
+      "name": "Sanskrit",
+      "native": "संस्कृतम्",
+      "essence": "सर्वं खल्विदं ब्रह्म — जीवात्मा परमात्मा च एकमेव अद्वितीयं सत्यम्; ज्ञानेन, ध्यानेन, अभयेन च मोक्षः लभ्यते।"
+    },
+    {
+      "code": "hi",
+      "gt": "hi",
+      "group": "indian",
+      "script": "devanagari",
+      "name": "Hindi",
+      "native": "हिन्दी",
+      "essence": "उपनिषदों का सार यह है कि सम्पूर्ण ब्रह्माण्ड एक ही अनन्त चेतना (ब्रह्म) से व्याप्त है, और हमारे भीतर स्थित आत्मा वही परम सत्य है।"
+    },
+    {
+      "code": "bn",
+      "gt": "bn",
+      "group": "indian",
+      "script": "bengali",
+      "name": "Bengali",
+      "native": "বাংলা",
+      "essence": "উপনিষদের মূল কথা হলো সমগ্র মহাবিশ্ব এক অনন্ত চৈতন্যে (ব্রহ্ম) ব্যাপ্ত, এবং আমাদের অন্তরের আত্মাই সেই পরম সত্য।"
+    },
+    {
+      "code": "mr",
+      "gt": "mr",
+      "group": "indian",
+      "script": "devanagari",
+      "name": "Marathi",
+      "native": "मराठी",
+      "essence": "उपनिषदांचे सार असे आहे की संपूर्ण विश्व एकाच अनंत चैतन्याने (ब्रह्म) व्यापलेले आहे आणि आपल्या अंतरंगातील आत्मा तोच परम सत्य आहे."
+    },
+    {
+      "code": "te",
+      "gt": "te",
+      "group": "indian",
+      "script": "telugu",
+      "name": "Telugu",
+      "native": "తెలుగు",
+      "essence": "ఉపనిషత్తుల సారం ఏమిటంటే ఈ సమస్త విశ్వం ఒకే అనంత చైతన్యంతో (బ్రహ్మం) నిండి ఉంది, మరియు మన లోపల ఉన్న ఆత్మయే ఆ పరమ సత్యం."
+    },
+    {
+      "code": "ta",
+      "gt": "ta",
+      "group": "indian",
+      "script": "tamil",
+      "name": "Tamil",
+      "native": "தமிழ்",
+      "essence": "உபநிடதங்களின் சாரம்: இந்த பிரபஞ்சம் முழுவதும் ஒரே எல்லையற்ற உணர்வால் (பிரம்மம்) நிறைந்துள்ளது; நம் உள்ளிருக்கும் ஆத்மாவே அந்தப் பரம சத்தியம்."
+    },
+    {
+      "code": "gu",
+      "gt": "gu",
+      "group": "indian",
+      "script": "gujarati",
+      "name": "Gujarati",
+      "native": "ગુજરાતી",
+      "essence": "ઉપનિષદોનો સાર એ છે કે સમગ્ર બ્રહ્માંડ એક જ અનંત ચેતના (બ્રહ્મ) થી વ્યાપ્ત છે, અને આપણી અંદરનો આત્મા જ તે પરમ સત્ય છે."
+    },
+    {
+      "code": "ur",
+      "gt": "ur",
+      "group": "indian",
+      "script": "iast",
+      "name": "Urdu",
+      "native": "اردو",
+      "essence": "اپنشدوں کا خلاصہ یہ ہے کہ پوری کائنات ایک لامتناہی شعور (برہم) سے معمور ہے، اور ہمارے اندر موجود آتما ہی وہ اعلیٰ ترین حقیقت ہے۔"
+    },
+    {
+      "code": "kn",
+      "gt": "kn",
+      "group": "indian",
+      "script": "kannada",
+      "name": "Kannada",
+      "native": "ಕನ್ನಡ",
+      "essence": "ಉಪನಿಷತ್ತುಗಳ ಸಾರವೆಂದರೆ ಸಮಸ್ತ ವಿಶ್ವವು ಒಂದೇ ಅನಂತ ಚೈತನ್ಯದಿಂದ (ಬ್ರಹ್ಮ) ವ್ಯಾಪಿಸಿದೆ, ಮತ್ತು ನಮ್ಮೊಳಗಿರುವ ಆತ್ಮವೇ ಆ ಪರಮ ಸತ್ಯವಾಗಿದೆ."
+    },
+    {
+      "code": "or",
+      "gt": "or",
+      "group": "indian",
+      "script": "odia",
+      "name": "Odia",
+      "native": "ଓଡ଼ିଆ",
+      "essence": "ଉପନିଷଦର ସାରମର୍ମ ହେଉଛି ସମଗ୍ର ବିଶ୍ୱ ଏକ ଅନନ୍ତ ଚେତନା (ବ୍ରହ୍ମ) ଦ୍ୱାରା ବ୍ୟାପ୍ତ, ଏବଂ ଆମ ଅନ୍ତରର ଆତ୍ମା ହିଁ ସେହି ପରମ ସତ୍ୟ।"
+    },
+    {
+      "code": "ml",
+      "gt": "ml",
+      "group": "indian",
+      "script": "malayalam",
+      "name": "Malayalam",
+      "native": "മലയാളം",
+      "essence": "ഉപനിഷത്തുകളുടെ സാരം ഇതാണ്: പ്രപഞ്ചം മുഴുവൻ ഒരൊറ്റ അനന്തമായ ബോധത്താൽ (ബ്രഹ്മം) നിറഞ്ഞിരിക്കുന്നു, നമ്മുടെ ഉള്ളിലെ ആത്മാവ് തന്നെയാണ് ആ പരമസത്യം."
+    },
+    {
+      "code": "pa",
+      "gt": "pa",
+      "group": "indian",
+      "script": "gurmukhi",
+      "name": "Punjabi",
+      "native": "ਪੰਜਾਬੀ",
+      "essence": "ਉਪਨਿਸ਼ਦਾਂ ਦਾ ਸਾਰ ਇਹ ਹੈ ਕਿ ਸਾਰਾ ਬ੍ਰਹਿਮੰਡ ਇੱਕ ਅਨੰਤ ਚੇਤਨਾ (ਬ੍ਰਹਮ) ਨਾਲ ਭਰਪੂਰ ਹੈ, ਅਤੇ ਸਾਡੇ ਅੰਦਰ ਦੀ ਆਤਮਾ ਹੀ ਉਹ ਪਰਮ ਸੱਚ ਹੈ।"
+    },
+    {
+      "code": "as",
+      "gt": "as",
+      "group": "indian",
+      "script": "bengali",
+      "name": "Assamese",
+      "native": "অসমীয়া",
+      "essence": "উপনিষদৰ সাৰমৰ্ম হ'ল সমগ্ৰ বিশ্ব এক অনন্ত চৈতন্যেৰে (ব্ৰহ্ম) ব্যাপ্ত, আৰু আমাৰ অন্তৰৰ আত্মাই সেই পৰম সত্য।"
+    },
+    {
+      "code": "mai",
+      "gt": "mai",
+      "group": "indian",
+      "script": "devanagari",
+      "name": "Maithili",
+      "native": "मैथिली",
+      "essence": "उपनिषदक सार ई अछि जे सम्पूर्ण ब्रह्माण्ड एकहि अनन्त चेतना (ब्रह्म) सँ व्याप्त अछि, आ हमरा सभक भीतर स्थित आत्मा ओही परम सत्य अछि।"
+    },
+    {
+      "code": "ks",
+      "gt": "hi",
+      "group": "indian",
+      "script": "devanagari",
+      "name": "Kashmiri",
+      "native": "कॉशुर",
+      "essence": "उपनिषदन हुन्द सार छु ज़ि सारुय क़ायनात छु अख अनन्त चेतना (ब्रह्म) सॅत्य भरित, तॖ असि अन्दर यूस आत्मा छु सुय छु परम सत्य।"
+    },
+    {
+      "code": "kok",
+      "gt": "gom",
+      "group": "indian",
+      "script": "devanagari",
+      "name": "Konkani",
+      "native": "कोंकणी",
+      "essence": "उपनिषदांचो सार असो की सगळें विश्व एकाच अनंत चैतन्यान (ब्रह्म) भरिल्लें आसा, आनी आमच्या भितरलो आत्मो होच तें परम सत्य आसा."
+    },
+    {
+      "code": "mni",
+      "gt": "mni-Mtei",
+      "group": "indian",
+      "script": "bengali",
+      "name": "Manipuri",
+      "native": "মৈতৈলোন্",
+      "essence": "উপনিষদশিংগী মরুওইবা ৱাখল্লোনদি মালেম পুম্বা অসিবু অরোইবা লৈতবা ব্রহ্মনা শন্দোক্তুনা লৈরি, অমসুং ঐখোয়গী মনুংদা লৈরিবা আত্মা অদু মদুগী অশেংবা চুম্বনি।"
+    },
+    {
+      "code": "ne",
+      "gt": "ne",
+      "group": "indian",
+      "script": "devanagari",
+      "name": "Nepali",
+      "native": "नेपाली",
+      "essence": "उपनिषद्हरूको सार यो हो कि सम्पूर्ण ब्रह्माण्ड एउटै अनन्त चेतना (ब्रह्म) ले व्याप्त छ, र हाम्रो भित्र रहेको आत्मा नै त्यो परम सत्य हो।"
+    },
+    {
+      "code": "brx",
+      "gt": "hi",
+      "group": "indian",
+      "script": "devanagari",
+      "name": "Bodo",
+      "native": "बड़ो",
+      "essence": "उपनिषदनि गुदि बाथ्राया जाबाय गासै मुलुगानो मोनसेल' जोबनो गैयै ब्रह्मजों आबुं, आरो जोंनि सिंनि आत्मायानो बे थार सैथो।"
+    },
+    {
+      "code": "doi",
+      "gt": "doi",
+      "group": "indian",
+      "script": "devanagari",
+      "name": "Dogri",
+      "native": "डोगरी",
+      "essence": "उपनिषदें दा सार एह् ऐ जे पूरा ब्रह्माण्ड इक अनंत चेतना (ब्रह्म) कन्नै भरया ऐ, ते साढ़े अंदर बैठी आत्मा गै ओह् परम सत्य ऐ।"
+    },
+    {
+      "code": "sat",
+      "gt": "hi",
+      "group": "indian",
+      "script": "iast",
+      "name": "Santhali",
+      "native": "ᱥᱟᱱᱛᱟᱲᱤ",
+      "essence": "Upanishad ko-renak asol katha do hoyok kana je gota dharti ar serma do mit-tan anant chetna (Brahman) te perej akana, ar abo bhitir re menak Atma ge ona sari satya kana."
+    },
+    {
+      "code": "sd",
+      "gt": "sd",
+      "group": "indian",
+      "script": "devanagari",
+      "name": "Sindhi",
+      "native": "سنڌي / सिन्धी",
+      "essence": "اپنشدن جو تت هي آهي ته سڄي ڪائنات هڪ ئي لاانتها شعور (برهم) سان ڀريل آهي، ۽ اسان جي اندر موجود آتما ئي اها اعليٰ سچائي آهي."
+    },
+    {
+      "code": "en",
+      "gt": "en",
+      "group": "world",
+      "script": "iast",
+      "name": "English",
+      "native": "English",
+      "essence": "The essence of the Upanishads is that the entire universe is pervaded by one infinite, non-dual Consciousness (Brahman), and the innermost Self within every being (Atman) is identical to that supreme Reality."
+    },
+    {
+      "code": "es",
+      "gt": "es",
+      "group": "world",
+      "script": "iast",
+      "name": "Spanish",
+      "native": "Español",
+      "essence": "La esencia de los Upanishads es que todo el universo está impregnado de una única Conciencia infinita y no dual (Brahman), y el Ser más íntimo en cada ser (Atman) es idéntico a esa Realidad suprema."
+    },
+    {
+      "code": "fr",
+      "gt": "fr",
+      "group": "world",
+      "script": "iast",
+      "name": "French",
+      "native": "Français",
+      "essence": "L'essence des Upanishads est que tout l'univers est imprégné d'une seule Conscience infinie et non-duelle (Brahman), et le Soi le plus profond en chaque être (Atman) est identique à cette Réalité suprême."
+    },
+    {
+      "code": "de",
+      "gt": "de",
+      "group": "world",
+      "script": "iast",
+      "name": "German",
+      "native": "Deutsch",
+      "essence": "Die Essenz der Upanishaden ist, dass das gesamte Universum von einem einzigen unendlichen, nicht-dualen Bewusstsein (Brahman) durchdrungen ist und das innerste Selbst (Atman) mit dieser höchsten Wirklichkeit identisch ist."
+    },
+    {
+      "code": "zh",
+      "gt": "zh-CN",
+      "group": "world",
+      "script": "iast",
+      "name": "Chinese (Mandarin)",
+      "native": "中文",
+      "essence": "奥义书的精髓在于：整个宇宙由唯一无限、不二的意识（梵，Brahman）所充盈，而每个生命内在最深的真我（阿特曼，Atman）正是这一至高实相本身。"
+    },
+    {
+      "code": "ja",
+      "gt": "ja",
+      "group": "world",
+      "script": "iast",
+      "name": "Japanese",
+      "native": "日本語",
+      "essence": "ウパニシャッドの本質は、全宇宙が唯一の無限・不二の意識（ブラフマン）に満ちており、すべての存在の最も深い内なる真我（アートマン）はその究極の実在と同一であるという教えです。"
+    },
+    {
+      "code": "ar",
+      "gt": "ar",
+      "group": "world",
+      "script": "iast",
+      "name": "Arabic",
+      "native": "العربية",
+      "essence": "جوهر الأوبانيشاد هو أن الكون بأسره يعمّه وعي واحد لا نهائي غير ثنائي (براهمان)، وأن الذات العميقة في كل كائن (أتمان) متحدة تماماً مع تلك الحقيقة العليا."
+    },
+    {
+      "code": "ru",
+      "gt": "ru",
+      "group": "world",
+      "script": "iast",
+      "name": "Russian",
+      "native": "Русский",
+      "essence": "Суть Упанишад заключается в том, что вся Вселенная пронизана единым бесконечным недвойственным Сознанием (Брахманом), а сокровенное «Я» каждого существа (Атман) тождественно этой высшей Реальности."
+    },
+    {
+      "code": "pt",
+      "gt": "pt",
+      "group": "world",
+      "script": "iast",
+      "name": "Portuguese",
+      "native": "Português",
+      "essence": "A essência dos Upanishads é que todo o universo é permeado por uma única Consciência infinita e não-dual (Brahman), e o Ser mais íntimo em cada ser (Atman) é idêntico a essa Realidade suprema."
+    },
+    {
+      "code": "ko",
+      "gt": "ko",
+      "group": "world",
+      "script": "iast",
+      "name": "Korean",
+      "native": "한국어",
+      "essence": "우파니샤드의 핵심은 온 우주가 하나의 무한하고 불이(不二)한 의식(브라만)으로 가득 차 있으며, 모든 존재의 가장 깊은 내면의 참나(아트만)가 바로 그 지고한 실재와 하나라는 가르침입니다."
+    }
+  ],
+  "mahavakyas": [
+    {
+      "sa": "प्रज्ञानं ब्रह्म",
+      "iast": "Prajñānam Brahma",
+      "en": "Consciousness is Brahman",
+      "hi": "प्रज्ञान (शुद्ध चेतना) ही ब्रह्म है",
+      "source_id": "aitareya",
+      "source_title": "Aitareya Upanishad (3.1.3)",
+      "veda": "Rigveda"
+    },
+    {
+      "sa": "अहं ब्रह्मास्मि",
+      "iast": "Aham Brahmāsmi",
+      "en": "I am Brahman",
+      "hi": "मैं ब्रह्म हूँ",
+      "source_id": "brihadaranyaka",
+      "source_title": "Brihadaranyaka Upanishad (1.4.10)",
+      "veda": "Shukla Yajurveda"
+    },
+    {
+      "sa": "तत्त्वमसि",
+      "iast": "Tat Tvam Asi",
+      "en": "That Thou Art",
+      "hi": "वह (परम सत्य) तू ही है",
+      "source_id": "chandogya",
+      "source_title": "Chandogya Upanishad (6.8.7)",
+      "veda": "Samaveda"
+    },
+    {
+      "sa": "अयमात्मा ब्रह्म",
+      "iast": "Ayam Ātmā Brahma",
+      "en": "This Self (Atman) is Brahman",
+      "hi": "यह आत्मा ही ब्रह्म है",
+      "source_id": "mandukya",
+      "source_title": "Mandukya Upanishad (1.2)",
+      "veda": "Atharvaveda"
+    }
+  ],
+  "pillars": [
+    {
+      "title": "Brahman — The Infinite Ground",
+      "sa": "सत्यं ज्ञानमनन्तं ब्रह्म",
+      "summary": "Ultimate reality is Truth (Satyam), Consciousness (Jnanam), and Infinity (Anantam) — both transcendent and immanent in every atom.",
+      "ref": "taittiriya"
+    },
+    {
+      "title": "Atman — The Immortal Witness",
+      "sa": "न जायते म्रियते वा विपश्चित्",
+      "summary": "The true Self is neither born nor dies; it is the silent witness behind body, breath, senses, and thoughts.",
+      "ref": "katha"
+    },
+    {
+      "title": "Pancha Kosha — Five Sheaths",
+      "sa": "अन्न · प्राण · मन · विज्ञान · आनन्द",
+      "summary": "Human existence spans five nested layers: physical (Annamaya), vital energy (Pranamaya), mental (Manomaya), intellect (Vijnanamaya), and bliss (Anandamaya).",
+      "ref": "taittiriya"
+    },
+    {
+      "title": "Four States & Turiya (OM)",
+      "sa": "जाग्रत् · स्वप्न · सुषुप्ति · तुरीय",
+      "summary": "Waking, dreaming, and deep sleep all arise and dissolve in Turiya — the peaceful, non-dual fourth ground symbolized by the silence after OM.",
+      "ref": "mandukya"
+    },
+    {
+      "title": "Shreyas vs. Preyas",
+      "sa": "श्रेयश्च प्रेयश्च मनुष्यमेतः",
+      "summary": "The wise choose the Good (Shreyas) that leads to lasting freedom over the merely Pleasant (Preyas) that binds.",
+      "ref": "katha"
+    },
+    {
+      "title": "Renunciation & Joyful Action",
+      "sa": "तेन त्यक्तेन भुञ्जीथाः",
+      "summary": "Since everything is pervaded by the Divine, enjoy life through letting go of possessiveness and greed.",
+      "ref": "isha"
+    },
+    {
+      "title": "Neti Neti — Beyond Concepts",
+      "sa": "नेति नेति",
+      "summary": "The Absolute cannot be trapped in any finite label ('not this, not this'); yet it is closer than your own breath.",
+      "ref": "brihadaranyaka"
+    },
+    {
+      "title": "Satyameva Jayate — Truth Alone Triumphs",
+      "sa": "सत्यमेव जयते नानृतम्",
+      "summary": "Truth alone prevails, never falsehood; by truth is laid out the luminous path of the sages.",
+      "ref": "mundaka"
+    }
+  ],
+  "principal_10": [
+    {
+      "id": "isha",
+      "title": "Isha Upanishad",
+      "veda": "Shukla Yajurveda",
+      "crux": "Everything is pervaded by the Divine; live in joyful detachment (tena tyaktena bhunjitha) and harmonize action with wisdom."
+    },
+    {
+      "id": "kena",
+      "title": "Kena Upanishad",
+      "veda": "Samaveda",
+      "crux": "Inquires 'By whom is the mind directed?' — Brahman is not what the eye sees, but that by which the eye sees."
+    },
+    {
+      "id": "katha",
+      "title": "Katha Upanishad",
+      "veda": "Krishna Yajurveda",
+      "crux": "Young Nachiketa's dialogue with Yama (Death) on immortality, Shreyas vs. Preyas, the Chariot allegory, and 'Arise, awake!'"
+    },
+    {
+      "id": "prashna",
+      "title": "Prashna Upanishad",
+      "veda": "Atharvaveda",
+      "crux": "Six seekers ask Sage Pippalada six foundational questions on creation, Prana (life force), sleep, OM, and the sixteen-fold Self."
+    },
+    {
+      "id": "mundaka",
+      "title": "Mundaka Upanishad",
+      "veda": "Atharvaveda",
+      "crux": "Distinguishes lower knowledge (Apara) from supreme Self-knowledge (Para); source of 'Satyameva Jayate' and the two birds on one tree."
+    },
+    {
+      "id": "mandukya",
+      "title": "Mandukya Upanishad",
+      "veda": "Atharvaveda",
+      "crux": "Shortest yet most concentrated Upanishad (12 mantras): maps A-U-M onto waking, dreaming, deep sleep, and Turiya."
+    },
+    {
+      "id": "taittiriya",
+      "title": "Taittiriya Upanishad",
+      "veda": "Krishna Yajurveda",
+      "crux": "Presents the Five Sheaths (Pancha Kosha), 'Satyam Jnanam Anantam Brahma', and the timeless convocation ethics ('Speak truth, practice dharma')."
+    },
+    {
+      "id": "aitareya",
+      "title": "Aitareya Upanishad",
+      "veda": "Rigveda",
+      "crux": "Traces cosmic creation and human consciousness to its apex declaration: 'Prajnanam Brahma' — Consciousness is Brahman."
+    },
+    {
+      "id": "chandogya",
+      "title": "Chandogya Upanishad",
+      "veda": "Samaveda",
+      "crux": "Dialogue of Uddalaka and Shvetaketu ('Tat Tvam Asi' — salt dissolved in water) and Satyakama Jabala's fearless truthfulness."
+    },
+    {
+      "id": "brihadaranyaka",
+      "title": "Brihadaranyaka Upanishad",
+      "veda": "Shukla Yajurveda",
+      "crux": "Largest Upanishad: Yajnavalkya's dialogues with Maitreyi and Gargi, 'Aham Brahmasmi', 'Neti Neti', and 'Asato ma sadgamaya'."
+    }
+  ]
+}
